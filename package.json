@@ -1,0 +1,22 @@
+{
+  "name": "itsd85-cicd-lab",
+  "version": "1.0.0",
+  "description": "ITSD 85 Laboratory 6: Automated Build, Test and Deployment (CI/CD)",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  }
+}
