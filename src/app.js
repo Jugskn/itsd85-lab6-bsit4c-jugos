@@ -35,7 +35,7 @@ function homePage(version) {
 <body>
   <main>
     <!-- DEMO: edit the heading below during the CI/CD demonstration -->
-    <h1>ITSD 85 CI/CD Lab</h1>
+    <h1>ITSD 85 - Automated Deployment Successful!</h1>
     <p class="subtitle">Automated Build, Test and Deployment</p>
     <p>Version: <span class="version">${version}</span></p>
     <div class="status"><span class="dot"></span> Application status: Running</div>
